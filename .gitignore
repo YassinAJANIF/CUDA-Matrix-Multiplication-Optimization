@@ -1,0 +1,6 @@
+/matmul
+/results/
+*.ncu-rep
+*.nsys-rep
+*.sqlite
+__pycache__/
